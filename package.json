@@ -1,9 +1,9 @@
 {
   "name": "feishu-sidebarplugin-wechatdata",
-  "version": "20260526",
-  "description": "飞书多维表格边栏插件，用于按 ghid 获取公众号文章列表，并补全文章详情与互动数据。",
+  "version": "20260619",
+  "description": "Fetch WeChat article lists by ghid, then fill article details and interaction metrics into Feishu Base.",
   "output": "dist",
-  "main": "index.html",
-  "author": "Codex",
+  "main": "dist/index.html",
+  "author": "ccailab",
   "license": "UNLICENSED"
 }

@@ -1,21 +1,20 @@
-# 微信公众号数据与文案插件
+# WeChat Article Data Assistant
 
-## 发布信息
-- 版本号: 20260526
-- 构建时间: 2026-05-26T16:02:17.558Z
-- 前端入口: dist/index.html
-- API 地址: https://www.ccailab.top
+## Release Info
+- Version: 20260619
+- Build time: 2026/6/19 17:26:11
+- Frontend entry: dist/index.html
+- API base URL: https://www.ccailab.top
 
-## 包内容
-- `dist/`: 飞书侧直接部署的静态前端产物
-- `manifest.json`: 发布元数据
-- `package.json`: 发布包元数据
-- `VERSION`: 当前发布版本号
-- `CHECKLIST.md`: 发布检查清单
+## Package Contents
+- `dist/`: static assets for Feishu plugin deployment
+- `manifest.json`: release metadata
+- `package.json`: package metadata
+- `VERSION`: release version marker
+- `CHECKLIST.md`: release checklist
 
-## 功能范围
-- 按 `ghid` 获取公众号文章列表并写入固定数据表
-- 按文章链接补全文章详情
-- 按文章链接补全互动数据
-- 支持用户认证、多语言、飞书多维表格写表
-
+## Features
+- Fetch article lists by `ghid`
+- Fill article details by article URL
+- Fill interaction metrics by article URL
+- Write article data into Feishu Base
