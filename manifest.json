@@ -1,6 +1,6 @@
 {
   "name": "WeChat Article Data Assistant",
-  "version": "20260619",
+  "version": "20260627",
   "description": "Fetch WeChat article lists by ghid, then fill article details and interaction metrics into Feishu Base.",
   "author": "ccailab",
   "homepage": "https://www.ccailab.top",
@@ -10,7 +10,7 @@
   "main": "dist/index.html",
   "output": "dist",
   "apiBaseUrl": "https://www.ccailab.top",
-  "buildTime": "2026-06-19T09:26:11.509Z",
+  "buildTime": "2026-06-27T14:08:00.723Z",
   "features": [
     "Fetch article lists by ghid",
     "Fill article details by URL",
