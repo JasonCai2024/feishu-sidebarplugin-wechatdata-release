@@ -1,10 +1,10 @@
 {
   "name": "微信公众号数据与文案插件",
-  "version": "20260803",
+  "version": "20260804",
   "description": "飞书多维表格边栏插件，用于按 ghid 获取公众号文章列表，并补全文章详情与互动数据。",
   "main": "index.html",
   "output": "dist",
   "homepage": "https://www.ccailab.top",
   "apiBaseUrl": "https://www.ccailab.top",
-  "buildTime": "2026-08-03T16:26:35.571Z"
+  "buildTime": "2026-08-04T15:04:36.242Z"
 }
